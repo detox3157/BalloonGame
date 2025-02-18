@@ -1,0 +1,61 @@
+using System;
+using System.Threading;
+using Core.Initiator;
+using Core.Services.Logger.Base;
+using Core.Services.SceneService;
+using UnityEngine;
+using Zenject;
+
+namespace Game.Core.Scripts.Initiator
+{
+    public class CoreInitiator : MonoBehaviour
+    {
+        private ISceneLoaderService _sceneLoaderService;
+
+        [Inject]
+        private void Setup(ISceneLoaderService sceneLoaderService)
+        {
+            _sceneLoaderService = sceneLoaderService;
+        }
+
+        private void Start()
+        {
+            _ = InitEntryPoint(CancellationTokenSource.CreateLinkedTokenSource(Application.exitCancellationToken));
+        }
+        
+        private async Awaitable InitEntryPoint(CancellationTokenSource cancellationTokenSource)
+        {
+            try
+            {
+                UpdateApplicationSettings();
+                InitializeServices();
+                await LoadGameScene(cancellationTokenSource);
+            }
+            catch (OperationCanceledException)
+            {
+                LogService.Log("Operation init core was cancelled");
+            }
+            catch (Exception e)
+            {
+                LogService.LogError(e.Message);
+                throw;
+            }
+        }
+        
+        private void UpdateApplicationSettings()
+        {
+            Screen.sleepTimeout = SleepTimeout.NeverSleep;
+            Application.targetFrameRate = 60;
+        }
+        
+        private void InitializeServices()
+        {
+            _sceneLoaderService.InitEntryPoint();
+        }
+        
+        private async Awaitable LoadGameScene(CancellationTokenSource cancellationTokenSource)
+        {
+            await _sceneLoaderService.TryLoadScene(SceneType.GameScene, new GameInitiatorEnterData(), cancellationTokenSource);
+        }
+    }
+}
