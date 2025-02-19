@@ -1,5 +1,6 @@
 using System;
 using System.Threading;
+using Core.MVC.LoadingScreen;
 using Core.Services.Logger.Base;
 using UnityEngine;
 
@@ -7,7 +8,13 @@ namespace Core.Services.StateMachineService
 {
     public class StateMachineService : IStateMachineService
     {
+        private readonly ILoadingScreenController _loadingScreenController;
         private IGameState _currentGameState;
+        
+        public StateMachineService(ILoadingScreenController loadingScreenController)
+        {
+            _loadingScreenController = loadingScreenController;
+        }
 
         public IGameState CurrentState()
         {
@@ -38,9 +45,13 @@ namespace Core.Services.StateMachineService
                     return;
                 }
                 
+                _loadingScreenController.Show();
                 await _currentGameState.ExitState(cancellationTokenSource);
+                _ = _loadingScreenController.SetLoadingSlider(0.5f, cancellationTokenSource);
                 _currentGameState = newState;
                 await _currentGameState.LoadState(cancellationTokenSource);
+                await _loadingScreenController.SetLoadingSlider(1, cancellationTokenSource);
+                _loadingScreenController.Hide();
                 await _currentGameState.StartState(cancellationTokenSource);
             }
             catch (OperationCanceledException)

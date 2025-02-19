@@ -1,6 +1,7 @@
 using System;
 using System.Threading;
 using Core.Initiator;
+using Core.MVC.LoadingScreen;
 using Core.Services.Logger.Base;
 using Core.Services.SceneService;
 using UnityEngine;
@@ -11,11 +12,13 @@ namespace Game.Core.Scripts.Initiator
     public class CoreInitiator : MonoBehaviour
     {
         private ISceneLoaderService _sceneLoaderService;
+        private ILoadingScreenController _loadingScreenController;
 
         [Inject]
-        private void Setup(ISceneLoaderService sceneLoaderService)
+        private void Setup(ISceneLoaderService sceneLoaderService, ILoadingScreenController loadingScreenController)
         {
             _sceneLoaderService = sceneLoaderService;
+            _loadingScreenController = loadingScreenController;
         }
 
         private void Start()
@@ -28,8 +31,10 @@ namespace Game.Core.Scripts.Initiator
             try
             {
                 UpdateApplicationSettings();
+                _loadingScreenController.Show();
                 InitializeServices();
                 await LoadGameScene(cancellationTokenSource);
+                await _loadingScreenController.SetLoadingSlider(1, cancellationTokenSource);
             }
             catch (OperationCanceledException)
             {
@@ -40,6 +45,8 @@ namespace Game.Core.Scripts.Initiator
                 LogService.LogError(e.Message);
                 throw;
             }
+            
+            _loadingScreenController.Hide();
         }
         
         private void UpdateApplicationSettings()

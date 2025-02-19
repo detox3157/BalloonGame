@@ -55,9 +55,12 @@
     <Compile Include="Assets/Game/Core/Scripts/Services/InitiatorInvokerService/ISceneInitiatorsService.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/StateMachineService/IStateInitiator.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/Logger/Base/LogService.cs" />
+    <Compile Include="Assets/Game/Core/Scripts/MVC/LoadingScreen/ILoadingScreenController.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/Logger/Base/LoggerBase.cs" />
+    <Compile Include="Assets/Game/Core/Scripts/Extensions/DOTweenExtensions.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/UpdateService/IUpdateSubscriptionService.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Extensions/StringExtensions.cs" />
+    <Compile Include="Assets/Game/Core/Scripts/MVC/LoadingScreen/LoadingScreenView.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Initiator/CoreInitiator.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/UpdateService/IFixedUpdatable.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/InitiatorInvokerService/ISceneInitiator.cs" />
@@ -67,6 +70,7 @@
     <Compile Include="Assets/Game/Core/Scripts/Services/StateMachineService/IGameState.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Extensions/CollectionExtensions.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/SceneService/ISceneLoaderService.cs" />
+    <Compile Include="Assets/Game/Core/Scripts/Helpers/AnimatedSliderView.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Initiator/Base/ISceneInitiator.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Installer/CoreInstaller.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Initiator/CoreInitiatorEnterData.cs" />
@@ -76,6 +80,7 @@
     <Compile Include="Assets/Game/Core/Scripts/Services/Logger/Base/ILogger.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/StateMachineService/GameStateType.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/UpdateService/ILateUpdatable.cs" />
+    <Compile Include="Assets/Game/Core/Scripts/MVC/LoadingScreen/LoadingScreenController.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/StateMachineService/StateMachineService.cs" />
     <Reference Include="UnityEngine">
       <HintPath>/Applications/Unity/Hub/Editor/6000.0.27f1c1/Unity.app/Contents/Managed/UnityEngine/UnityEngine.dll</HintPath>
