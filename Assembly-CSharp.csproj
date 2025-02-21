@@ -82,6 +82,14 @@
     <Compile Include="Assets/Game/Core/Scripts/Services/UpdateService/ILateUpdatable.cs" />
     <Compile Include="Assets/Game/Core/Scripts/MVC/LoadingScreen/LoadingScreenController.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/StateMachineService/StateMachineService.cs" />
+    <Compile Include="Assets\Game\Core\Scripts\Services\CommandFactory\BaseCommand.cs" />
+    <Compile Include="Assets\Game\Core\Scripts\Services\CommandFactory\CommandFactory.cs" />
+    <Compile Include="Assets\Game\Core\Scripts\Services\CommandFactory\IBaseCommand.cs" />
+    <Compile Include="Assets\Game\Core\Scripts\Services\CommandFactory\ICommandAsync.cs" />
+    <Compile Include="Assets\Game\Core\Scripts\Services\CommandFactory\ICommandAsyncWithResult.cs" />
+    <Compile Include="Assets\Game\Core\Scripts\Services\CommandFactory\ICommandFactory.cs" />
+    <Compile Include="Assets\Game\Core\Scripts\Services\CommandFactory\ICommandVoid.cs" />
+    <Compile Include="Assets\Game\Core\Scripts\Services\CommandFactory\ICommandWithResult.cs" />
     <Reference Include="UnityEngine">
       <HintPath>/Applications/Unity/Hub/Editor/6000.0.27f1c1/Unity.app/Contents/Managed/UnityEngine/UnityEngine.dll</HintPath>
     </Reference>
@@ -1016,6 +1024,16 @@
       <Project>{84d41472-3033-8aa1-9d94-b8dc3c156eb0}</Project>
       <Name>Zenject</Name>
     </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Assets\Game\Core\Scripts\Services\CommandFactory\BaseCommand.cs.meta" />
+    <Content Include="Assets\Game\Core\Scripts\Services\CommandFactory\CommandFactory.cs.meta" />
+    <Content Include="Assets\Game\Core\Scripts\Services\CommandFactory\IBaseCommand.cs.meta" />
+    <Content Include="Assets\Game\Core\Scripts\Services\CommandFactory\ICommandAsync.cs.meta" />
+    <Content Include="Assets\Game\Core\Scripts\Services\CommandFactory\ICommandAsyncWithResult.cs.meta" />
+    <Content Include="Assets\Game\Core\Scripts\Services\CommandFactory\ICommandFactory.cs.meta" />
+    <Content Include="Assets\Game\Core\Scripts\Services\CommandFactory\ICommandVoid.cs.meta" />
+    <Content Include="Assets\Game\Core\Scripts\Services\CommandFactory\ICommandWithResult.cs.meta" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <!-- To modify your build process, add your task inside one of the targets below and uncomment it.

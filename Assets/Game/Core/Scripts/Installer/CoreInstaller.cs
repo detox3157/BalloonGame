@@ -1,5 +1,6 @@
 using Core.MVC.LoadingScreen;
 using Core.Services;
+using Core.Services.CommandFactory;
 using Core.Services.Logger;
 using Core.Services.SceneService;
 using Core.Services.StateMachineService;
@@ -23,6 +24,7 @@ namespace Core.Installer
             Container.BindInterfacesTo<UpdateSubscriptionService>().FromInstance(_updateSubscriptionService).AsSingle().NonLazy();
             Container.BindInterfacesTo<SceneInitiatorsService>().AsSingle().NonLazy();
             Container.BindInterfacesTo<LoadingScreenController>().AsSingle().WithArguments(_loadingScreenView).NonLazy();
+            Container.BindInterfacesTo<CommandFactory>().AsSingle().CopyIntoAllSubContainers().NonLazy();
         }
     }
 }
