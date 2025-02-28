@@ -46,23 +46,37 @@
     <Analyzer Include="/Applications/Unity/Hub/Editor/6000.0.27f1c1/Unity.app/Contents/Tools/Unity.SourceGenerators/Unity.UIToolkit.SourceGenerator.dll" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Assets/Game/Core/Scripts/Services/CommandFactory/ICommandAsync.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/InitiatorInvokerService/SceneInitiatorsService.cs" />
+    <Compile Include="Assets/Game/Core/Scripts/Services/AddressablesLoader/IAddressablesLoaderService.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/UpdateService/UpdateSubscriptionService.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/Logger/Base/LogTopicType.cs" />
+    <Compile Include="Assets/Game/Core/Scripts/Services/CommandFactory/CommandFactory.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/Logger/UnityLogger.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/SceneService/SceneType.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/StateMachineService/BaseGameState.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/InitiatorInvokerService/ISceneInitiatorsService.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/StateMachineService/IStateInitiator.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/Logger/Base/LogService.cs" />
+    <Compile Include="Assets/Game/Core/Scripts/Services/Serializers/Serializer/ISerializerService.cs" />
     <Compile Include="Assets/Game/Core/Scripts/MVC/LoadingScreen/ILoadingScreenController.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/Logger/Base/LoggerBase.cs" />
+    <Compile Include="Assets/Game/Core/Scripts/Services/DataPersistence/IDataPersistence.cs" />
+    <Compile Include="Assets/Game/Core/Scripts/Services/ResourcesLoaderService/IResourcesLoaderService.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Extensions/DOTweenExtensions.cs" />
+    <Compile Include="Assets/Game/Core/Scripts/Services/AddressablesLoader/AddressablesLoaderService.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/UpdateService/IUpdateSubscriptionService.cs" />
+    <Compile Include="Assets/Game/Core/Scripts/Services/AssetBundleLoaderService/IAssetBundleLoaderService.cs" />
+    <Compile Include="Assets/Game/Core/Scripts/Services/AssetBundleLoaderService/AssetBundleLoaderService.cs" />
+    <Compile Include="Assets/Game/Core/Scripts/Services/Serializers/Serializer/SerializerService.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Extensions/StringExtensions.cs" />
+    <Compile Include="Assets/Game/Core/Scripts/Services/Serializers/NewSoftJson/NewSoftJsonSerializer.cs" />
+    <Compile Include="Assets/Game/Core/Scripts/Services/CommandFactory/BaseCommand.cs" />
     <Compile Include="Assets/Game/Core/Scripts/MVC/LoadingScreen/LoadingScreenView.cs" />
+    <Compile Include="Assets/Game/Core/Scripts/Services/CommandFactory/ICommandAsyncWithResult.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Initiator/CoreInitiator.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/UpdateService/IFixedUpdatable.cs" />
+    <Compile Include="Assets/Game/Core/Scripts/Services/DataPersistence/PlayerPrefsDataPersistence.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/InitiatorInvokerService/ISceneInitiator.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Utils/AwaitableUtils.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/StateMachineService/IStateMachineService.cs" />
@@ -73,23 +87,23 @@
     <Compile Include="Assets/Game/Core/Scripts/Helpers/AnimatedSliderView.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Initiator/Base/ISceneInitiator.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Installer/CoreInstaller.cs" />
+    <Compile Include="Assets/Game/Core/Scripts/Services/CommandFactory/ICommandWithResult.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Initiator/CoreInitiatorEnterData.cs" />
+    <Compile Include="Assets/Game/Core/Scripts/Services/ResourcesLoaderService/ResourcesLoaderService.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/SceneService/SceneLoaderService.cs" />
+    <Compile Include="Assets/Game/Core/Scripts/Services/CommandFactory/ICommandVoid.cs" />
+    <Compile Include="Assets/Game/Core/Scripts/Services/Serializers/NewSoftJson/CustomContractResolver.cs" />
+    <Compile Include="Assets/Game/Core/Scripts/Utils/EncryptionUtils.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/UpdateService/IUpdatable.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Initiator/Base/IInitiatorEnterData.cs" />
+    <Compile Include="Assets/Game/Core/Scripts/Services/CommandFactory/ICommandFactory.cs" />
+    <Compile Include="Assets/Game/Core/Scripts/Services/CommandFactory/IBaseCommand.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/Logger/Base/ILogger.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/StateMachineService/GameStateType.cs" />
+    <Compile Include="Assets/Game/Core/Scripts/Services/Serializers/Serializer/ISerializer.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/UpdateService/ILateUpdatable.cs" />
     <Compile Include="Assets/Game/Core/Scripts/MVC/LoadingScreen/LoadingScreenController.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/StateMachineService/StateMachineService.cs" />
-    <Compile Include="Assets\Game\Core\Scripts\Services\CommandFactory\BaseCommand.cs" />
-    <Compile Include="Assets\Game\Core\Scripts\Services\CommandFactory\CommandFactory.cs" />
-    <Compile Include="Assets\Game\Core\Scripts\Services\CommandFactory\IBaseCommand.cs" />
-    <Compile Include="Assets\Game\Core\Scripts\Services\CommandFactory\ICommandAsync.cs" />
-    <Compile Include="Assets\Game\Core\Scripts\Services\CommandFactory\ICommandAsyncWithResult.cs" />
-    <Compile Include="Assets\Game\Core\Scripts\Services\CommandFactory\ICommandFactory.cs" />
-    <Compile Include="Assets\Game\Core\Scripts\Services\CommandFactory\ICommandVoid.cs" />
-    <Compile Include="Assets\Game\Core\Scripts\Services\CommandFactory\ICommandWithResult.cs" />
     <Reference Include="UnityEngine">
       <HintPath>/Applications/Unity/Hub/Editor/6000.0.27f1c1/Unity.app/Contents/Managed/UnityEngine/UnityEngine.dll</HintPath>
     </Reference>
@@ -1024,16 +1038,6 @@
       <Project>{84d41472-3033-8aa1-9d94-b8dc3c156eb0}</Project>
       <Name>Zenject</Name>
     </ProjectReference>
-  </ItemGroup>
-  <ItemGroup>
-    <Content Include="Assets\Game\Core\Scripts\Services\CommandFactory\BaseCommand.cs.meta" />
-    <Content Include="Assets\Game\Core\Scripts\Services\CommandFactory\CommandFactory.cs.meta" />
-    <Content Include="Assets\Game\Core\Scripts\Services\CommandFactory\IBaseCommand.cs.meta" />
-    <Content Include="Assets\Game\Core\Scripts\Services\CommandFactory\ICommandAsync.cs.meta" />
-    <Content Include="Assets\Game\Core\Scripts\Services\CommandFactory\ICommandAsyncWithResult.cs.meta" />
-    <Content Include="Assets\Game\Core\Scripts\Services\CommandFactory\ICommandFactory.cs.meta" />
-    <Content Include="Assets\Game\Core\Scripts\Services\CommandFactory\ICommandVoid.cs.meta" />
-    <Content Include="Assets\Game\Core\Scripts\Services\CommandFactory\ICommandWithResult.cs.meta" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <!-- To modify your build process, add your task inside one of the targets below and uncomment it.
