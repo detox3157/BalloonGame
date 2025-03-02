@@ -52,22 +52,27 @@
     <Compile Include="Assets/Game/Core/Scripts/Services/UpdateService/UpdateSubscriptionService.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/Logger/Base/LogTopicType.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/CommandFactory/CommandFactory.cs" />
+    <Compile Include="Assets/Game/Core/Scripts/Services/AudioService/AudioClipsScriptableObject.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/Logger/UnityLogger.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/SceneService/SceneType.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/StateMachineService/BaseGameState.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/InitiatorInvokerService/ISceneInitiatorsService.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/StateMachineService/IStateInitiator.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/Logger/Base/LogService.cs" />
+    <Compile Include="Assets/Game/Core/Scripts/Services/AudioService/AudioService.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/Serializers/Serializer/ISerializerService.cs" />
     <Compile Include="Assets/Game/Core/Scripts/MVC/LoadingScreen/ILoadingScreenController.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/Logger/Base/LoggerBase.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/DataPersistence/IDataPersistence.cs" />
+    <Compile Include="Assets/Game/Core/Scripts/MVC/WorldCamera/WorldCameraView.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/ResourcesLoaderService/IResourcesLoaderService.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Extensions/DOTweenExtensions.cs" />
+    <Compile Include="Assets/Game/Core/Scripts/MVC/WorldCamera/WorldCameraController.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/AddressablesLoader/AddressablesLoaderService.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/UpdateService/IUpdateSubscriptionService.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/AssetBundleLoaderService/IAssetBundleLoaderService.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/AssetBundleLoaderService/AssetBundleLoaderService.cs" />
+    <Compile Include="Assets/Game/Core/Scripts/MVC/UICamera/IUICameraController.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/Serializers/Serializer/SerializerService.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Extensions/StringExtensions.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/Serializers/NewSoftJson/NewSoftJsonSerializer.cs" />
@@ -80,30 +85,42 @@
     <Compile Include="Assets/Game/Core/Scripts/Services/InitiatorInvokerService/ISceneInitiator.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Utils/AwaitableUtils.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/StateMachineService/IStateMachineService.cs" />
+    <Compile Include="Assets/Game/Core/Scripts/Helpers/SerializableDictionary/SerializableDictionary.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Initiator/GameInitiatorEnterData.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/StateMachineService/IGameState.cs" />
+    <Compile Include="Assets/Game/Core/Scripts/MVC/WorldCamera/IWorldCameraController.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Extensions/CollectionExtensions.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/SceneService/ISceneLoaderService.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Helpers/AnimatedSliderView.cs" />
+    <Compile Include="Assets/Game/Core/Scripts/Services/AudioService/IAudioService.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Initiator/Base/ISceneInitiator.cs" />
+    <Compile Include="Assets/Game/Core/Scripts/Services/AudioService/AudioPlayType.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Installer/CoreInstaller.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/CommandFactory/ICommandWithResult.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Initiator/CoreInitiatorEnterData.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/ResourcesLoaderService/ResourcesLoaderService.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/SceneService/SceneLoaderService.cs" />
+    <Compile Include="Assets/Game/Core/Scripts/MVC/UICamera/UICameraView.cs" />
+    <Compile Include="Assets/Game/Core/Scripts/Helpers/SerializableDictionary/SerializableHashSet.cs" />
+    <Compile Include="Assets/Game/Core/Scripts/Services/BroadcastService/BroadcastService.cs" />
+    <Compile Include="Assets/Game/Core/Scripts/Services/AudioService/AudioClipType.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/CommandFactory/ICommandVoid.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/Serializers/NewSoftJson/CustomContractResolver.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Utils/EncryptionUtils.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/UpdateService/IUpdatable.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Initiator/Base/IInitiatorEnterData.cs" />
+    <Compile Include="Assets/Game/Core/Scripts/Audio/CoreAudioClipsScriptableObject.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/CommandFactory/ICommandFactory.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/CommandFactory/IBaseCommand.cs" />
+    <Compile Include="Assets/Game/Core/Scripts/Services/AudioService/AudioChannelType.cs" />
+    <Compile Include="Assets/Game/Core/Scripts/MVC/UICamera/UICameraController.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/Logger/Base/ILogger.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/StateMachineService/GameStateType.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/Serializers/Serializer/ISerializer.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/UpdateService/ILateUpdatable.cs" />
     <Compile Include="Assets/Game/Core/Scripts/MVC/LoadingScreen/LoadingScreenController.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/StateMachineService/StateMachineService.cs" />
+    <Compile Include="Assets\Plugins\InputSystem\GameInputActions.cs" />
     <Reference Include="UnityEngine">
       <HintPath>/Applications/Unity/Hub/Editor/6000.0.27f1c1/Unity.app/Contents/Managed/UnityEngine/UnityEngine.dll</HintPath>
     </Reference>
@@ -481,6 +498,9 @@
     </Reference>
     <Reference Include="Zenject.ReflectionBaking.Mono.Cecil.Mdb">
       <HintPath>/Users/mac/Desktop/BalloonGame/Assets/Plugins/Zenject/OptionalExtras/ReflectionBaking/Lib/Zenject.ReflectionBaking.Mono.Cecil.Mdb.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>/Users/mac/Desktop/BalloonGame/Library/PackageCache/com.unity.nuget.newtonsoft-json/Runtime/Newtonsoft.Json.dll</HintPath>
     </Reference>
     <Reference Include="UnityEditor.iOS.Extensions.Xcode">
       <HintPath>/Applications/Unity/Hub/Editor/6000.0.27f1c1/Unity.app/Contents/PlaybackEngines/MacStandaloneSupport/UnityEditor.iOS.Extensions.Xcode.dll</HintPath>
@@ -1038,6 +1058,11 @@
       <Project>{84d41472-3033-8aa1-9d94-b8dc3c156eb0}</Project>
       <Name>Zenject</Name>
     </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Assets\Plugins\InputSystem\GameInputActions.cs.meta" />
+    <Content Include="Assets\Plugins\InputSystem\GameInputActions.inputactions" />
+    <Content Include="Assets\Plugins\InputSystem\GameInputActions.inputactions.meta" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <!-- To modify your build process, add your task inside one of the targets below and uncomment it.

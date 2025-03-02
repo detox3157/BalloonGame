@@ -21,6 +21,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Zenject-TestFramework", "Ze
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Zenject-PoolMonitor-Editor", "Zenject-PoolMonitor-Editor.csproj", "{fbbab988-e0f4-72c3-a686-75bf25889fee}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp-Editor", "Assembly-CSharp-Editor.csproj", "{43298c3c-19f4-a6bf-344b-01a912be295b}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -46,6 +48,8 @@ Global
 		{287252cf-03e0-ab1f-da72-5e0988ebb988}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{fbbab988-e0f4-72c3-a686-75bf25889fee}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{fbbab988-e0f4-72c3-a686-75bf25889fee}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{43298c3c-19f4-a6bf-344b-01a912be295b}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{43298c3c-19f4-a6bf-344b-01a912be295b}.Debug|Any CPU.Build.0 = Debug|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
