@@ -120,6 +120,17 @@
     <Compile Include="Assets/Game/Core/Scripts/Services/UpdateService/ILateUpdatable.cs" />
     <Compile Include="Assets/Game/Core/Scripts/MVC/LoadingScreen/LoadingScreenController.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/StateMachineService/StateMachineService.cs" />
+    <Compile Include="Assets\Game\Gameplay\Scripts\Initiator\GameInitiator.cs" />
+    <Compile Include="Assets\Game\Gameplay\Scripts\Initiator\IGameInitiator.cs" />
+    <Compile Include="Assets\Game\Gameplay\Scripts\Services\Levels\ILevelsDataService.cs" />
+    <Compile Include="Assets\Game\Gameplay\Scripts\Services\Levels\LevelsDataService.cs" />
+    <Compile Include="Assets\Game\Gameplay\Scripts\Services\Levels\ScriptableObjects\LevelData.cs" />
+    <Compile Include="Assets\Game\Gameplay\Scripts\Services\Levels\ScriptableObjects\LevelsData.cs" />
+    <Compile Include="Assets\Game\Gameplay\Scripts\Installer\GameInstaller.cs" />
+    <Compile Include="Assets\Game\Gameplay\Scripts\States\GamePlayState\GamePlayInitatorEnterData.cs" />
+    <Compile Include="Assets\Game\Gameplay\Scripts\States\GamePlayState\GamePlayState.cs" />
+    <Compile Include="Assets\Game\Gameplay\Scripts\States\LobbyState\LobbyInitiatorEnterData.cs" />
+    <Compile Include="Assets\Game\Gameplay\Scripts\States\LobbyState\LobbyState.cs" />
     <Compile Include="Assets\Plugins\InputSystem\GameInputActions.cs" />
     <Reference Include="UnityEngine">
       <HintPath>/Applications/Unity/Hub/Editor/6000.0.27f1c1/Unity.app/Contents/Managed/UnityEngine/UnityEngine.dll</HintPath>
@@ -1060,6 +1071,21 @@
     </ProjectReference>
   </ItemGroup>
   <ItemGroup>
+    <Content Include="Assets\Game\Gameplay\Scripts\Initiator\GameInitiator.cs.meta" />
+    <Content Include="Assets\Game\Gameplay\Scripts\Initiator\IGameInitiator.cs.meta" />
+    <Content Include="Assets\Game\Gameplay\Scripts\Services\Levels.meta" />
+    <Content Include="Assets\Game\Gameplay\Scripts\Services\Levels\ILevelsDataService.cs.meta" />
+    <Content Include="Assets\Game\Gameplay\Scripts\Services\Levels\LevelsDataService.cs.meta" />
+    <Content Include="Assets\Game\Gameplay\Scripts\Services\Levels\ScriptableObjects.meta" />
+    <Content Include="Assets\Game\Gameplay\Scripts\Services\Levels\ScriptableObjects\LevelData.cs.meta" />
+    <Content Include="Assets\Game\Gameplay\Scripts\Services\Levels\ScriptableObjects\LevelsData.cs.meta" />
+    <Content Include="Assets\Game\Gameplay\Scripts\Installer\GameInstaller.cs.meta" />
+    <Content Include="Assets\Game\Gameplay\Scripts\States\GamePlayState.meta" />
+    <Content Include="Assets\Game\Gameplay\Scripts\States\GamePlayState\GamePlayInitatorEnterData.cs.meta" />
+    <Content Include="Assets\Game\Gameplay\Scripts\States\GamePlayState\GamePlayState.cs.meta" />
+    <Content Include="Assets\Game\Gameplay\Scripts\States\LobbyState.meta" />
+    <Content Include="Assets\Game\Gameplay\Scripts\States\LobbyState\LobbyInitiatorEnterData.cs.meta" />
+    <Content Include="Assets\Game\Gameplay\Scripts\States\LobbyState\LobbyState.cs.meta" />
     <Content Include="Assets\Plugins\InputSystem\GameInputActions.cs.meta" />
     <Content Include="Assets\Plugins\InputSystem\GameInputActions.inputactions" />
     <Content Include="Assets\Plugins\InputSystem\GameInputActions.inputactions.meta" />
