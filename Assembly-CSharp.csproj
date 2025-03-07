@@ -120,6 +120,18 @@
     <Compile Include="Assets/Game/Core/Scripts/Services/UpdateService/ILateUpdatable.cs" />
     <Compile Include="Assets/Game/Core/Scripts/MVC/LoadingScreen/LoadingScreenController.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/StateMachineService/StateMachineService.cs" />
+    <Compile Include="Assets\Game\Gameplay\GameStates\LobbyState\Scripts\Commands\EntryPoint\EnterLobbyStateCommand.cs" />
+    <Compile Include="Assets\Game\Gameplay\GameStates\LobbyState\Scripts\Commands\EntryPoint\ExitLobbyStateCommand.cs" />
+    <Compile Include="Assets\Game\Gameplay\GameStates\LobbyState\Scripts\Initiator\ILobbyInitiator.cs" />
+    <Compile Include="Assets\Game\Gameplay\GameStates\LobbyState\Scripts\Initiator\LobbyInitiator.cs" />
+    <Compile Include="Assets\Game\Gameplay\GameStates\LobbyState\Scripts\UI\ILevelsButtonsController.cs" />
+    <Compile Include="Assets\Game\Gameplay\GameStates\LobbyState\Scripts\UI\ILobbyUiCanvasController.cs" />
+    <Compile Include="Assets\Game\Gameplay\GameStates\LobbyState\Scripts\UI\LevelButtonView.cs" />
+    <Compile Include="Assets\Game\Gameplay\GameStates\LobbyState\Scripts\UI\LevelsButtonsController.cs" />
+    <Compile Include="Assets\Game\Gameplay\GameStates\LobbyState\Scripts\UI\LevelsButtonsView.cs" />
+    <Compile Include="Assets\Game\Gameplay\GameStates\LobbyState\Scripts\UI\LobbyUiCanvasController.cs" />
+    <Compile Include="Assets\Game\Gameplay\GameStates\LobbyState\Scripts\UI\LobbyUiCanvasView.cs" />
+    <Compile Include="Assets\Game\Gameplay\GameStates\LobbyState\Scripts\Zenject\LobbyInstaller.cs" />
     <Compile Include="Assets\Game\Gameplay\Scripts\Initiator\GameInitiator.cs" />
     <Compile Include="Assets\Game\Gameplay\Scripts\Initiator\IGameInitiator.cs" />
     <Compile Include="Assets\Game\Gameplay\Scripts\Services\Levels\ILevelsDataService.cs" />
@@ -1071,6 +1083,19 @@
     </ProjectReference>
   </ItemGroup>
   <ItemGroup>
+    <Content Include="Assets\Game\Gameplay\GameStates\LobbyState\Scripts\Commands\EntryPoint.meta" />
+    <Content Include="Assets\Game\Gameplay\GameStates\LobbyState\Scripts\Commands\EntryPoint\EnterLobbyStateCommand.cs.meta" />
+    <Content Include="Assets\Game\Gameplay\GameStates\LobbyState\Scripts\Commands\EntryPoint\ExitLobbyStateCommand.cs.meta" />
+    <Content Include="Assets\Game\Gameplay\GameStates\LobbyState\Scripts\Initiator\ILobbyInitiator.cs.meta" />
+    <Content Include="Assets\Game\Gameplay\GameStates\LobbyState\Scripts\Initiator\LobbyInitiator.cs.meta" />
+    <Content Include="Assets\Game\Gameplay\GameStates\LobbyState\Scripts\UI\ILevelsButtonsController.cs.meta" />
+    <Content Include="Assets\Game\Gameplay\GameStates\LobbyState\Scripts\UI\ILobbyUiCanvasController.cs.meta" />
+    <Content Include="Assets\Game\Gameplay\GameStates\LobbyState\Scripts\UI\LevelButtonView.cs.meta" />
+    <Content Include="Assets\Game\Gameplay\GameStates\LobbyState\Scripts\UI\LevelsButtonsController.cs.meta" />
+    <Content Include="Assets\Game\Gameplay\GameStates\LobbyState\Scripts\UI\LevelsButtonsView.cs.meta" />
+    <Content Include="Assets\Game\Gameplay\GameStates\LobbyState\Scripts\UI\LobbyUiCanvasController.cs.meta" />
+    <Content Include="Assets\Game\Gameplay\GameStates\LobbyState\Scripts\UI\LobbyUiCanvasView.cs.meta" />
+    <Content Include="Assets\Game\Gameplay\GameStates\LobbyState\Scripts\Zenject\LobbyInstaller.cs.meta" />
     <Content Include="Assets\Game\Gameplay\Scripts\Initiator\GameInitiator.cs.meta" />
     <Content Include="Assets\Game\Gameplay\Scripts\Initiator\IGameInitiator.cs.meta" />
     <Content Include="Assets\Game\Gameplay\Scripts\Services\Levels.meta" />
