@@ -120,6 +120,14 @@
     <Compile Include="Assets/Game/Core/Scripts/Services/UpdateService/ILateUpdatable.cs" />
     <Compile Include="Assets/Game/Core/Scripts/MVC/LoadingScreen/LoadingScreenController.cs" />
     <Compile Include="Assets/Game/Core/Scripts/Services/StateMachineService/StateMachineService.cs" />
+    <Compile Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\Commands\EntryPoint\ExitGamePlayStateCommand.cs" />
+    <Compile Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\Commands\EntryPoint\LoadGamePlayStateCommand.cs" />
+    <Compile Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\Commands\EntryPoint\StartGamePlayStateCommand.cs" />
+    <Compile Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\Initiator\GamePlayInitiator.cs" />
+    <Compile Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\Initiator\IGamePlayInitiator.cs" />
+    <Compile Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\Services\GamePlayData\GamePlayDataService.cs" />
+    <Compile Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\Services\GamePlayData\IGamePlayDataService.cs" />
+    <Compile Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\Installer\GamePlayInstaller.cs" />
     <Compile Include="Assets\Game\Gameplay\GameStates\LobbyState\Scripts\Commands\EntryPoint\EnterLobbyStateCommand.cs" />
     <Compile Include="Assets\Game\Gameplay\GameStates\LobbyState\Scripts\Commands\EntryPoint\ExitLobbyStateCommand.cs" />
     <Compile Include="Assets\Game\Gameplay\GameStates\LobbyState\Scripts\Initiator\ILobbyInitiator.cs" />
@@ -1083,6 +1091,14 @@
     </ProjectReference>
   </ItemGroup>
   <ItemGroup>
+    <Content Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\Commands\EntryPoint\ExitGamePlayStateCommand.cs.meta" />
+    <Content Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\Commands\EntryPoint\LoadGamePlayStateCommand.cs.meta" />
+    <Content Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\Commands\EntryPoint\StartGamePlayStateCommand.cs.meta" />
+    <Content Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\Initiator\GamePlayInitiator.cs.meta" />
+    <Content Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\Initiator\IGamePlayInitiator.cs.meta" />
+    <Content Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\Services\GamePlayData\GamePlayDataService.cs.meta" />
+    <Content Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\Services\GamePlayData\IGamePlayDataService.cs.meta" />
+    <Content Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\Installer\GamePlayInstaller.cs.meta" />
     <Content Include="Assets\Game\Gameplay\GameStates\LobbyState\Scripts\Commands\EntryPoint.meta" />
     <Content Include="Assets\Game\Gameplay\GameStates\LobbyState\Scripts\Commands\EntryPoint\EnterLobbyStateCommand.cs.meta" />
     <Content Include="Assets\Game\Gameplay\GameStates\LobbyState\Scripts\Commands\EntryPoint\ExitLobbyStateCommand.cs.meta" />
@@ -1114,6 +1130,9 @@
     <Content Include="Assets\Plugins\InputSystem\GameInputActions.cs.meta" />
     <Content Include="Assets\Plugins\InputSystem\GameInputActions.inputactions" />
     <Content Include="Assets\Plugins\InputSystem\GameInputActions.inputactions.meta" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\Services\" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <!-- To modify your build process, add your task inside one of the targets below and uncomment it.
