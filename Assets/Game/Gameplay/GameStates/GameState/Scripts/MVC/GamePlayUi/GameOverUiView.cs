@@ -1,12 +1,12 @@
 using System;
 using System.Threading;
-using CoreDomain.Scripts.Extensions;
-using CoreDomain.Scripts.Helpers;
-using CoreDomain.Scripts.Services.Logger.Base;
+using Core.Extensions;
+using Core.Helpers;
+using Core.Services.Logger.Base;
 using TMPro;
 using UnityEngine;
 
-namespace CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Mvc.GamePlayUi
+namespace GameStates.GameState.Mvc.GamePlayUi
 {
     public class GameOverUiView : MonoBehaviour
     {

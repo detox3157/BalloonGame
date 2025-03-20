@@ -1,6 +1,6 @@
 using System.Threading;
 
-namespace CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Services.LevelCancellationToken
+namespace GameStates.GameState.Services.LevelCancellationToken
 {
     public interface ILevelCancellationTokenService
     {

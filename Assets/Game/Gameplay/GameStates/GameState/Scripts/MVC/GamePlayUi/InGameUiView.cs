@@ -1,10 +1,10 @@
 using System;
 using System.Threading;
-using CoreDomain.Scripts.Helpers;
+using Core.Helpers;
 using UnityEngine;
 using UnityEngine.UI;
 
-namespace CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Mvc.GamePlayUi
+namespace GameStates.GameState.Mvc.GamePlayUi
 {
     public class InGameUiView : MonoBehaviour
     {

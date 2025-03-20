@@ -1,9 +1,9 @@
 using System.Threading;
-using CoreDomain.Scripts.Helpers;
+using Core.Helpers;
 using TMPro;
 using UnityEngine;
 
-namespace CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Mvc.GamePlayUi
+namespace GameStates.GameState.Mvc.GamePlayUi
 {
     public class WinUiView : MonoBehaviour
     {

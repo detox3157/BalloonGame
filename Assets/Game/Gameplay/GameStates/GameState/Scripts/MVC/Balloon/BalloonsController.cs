@@ -1,10 +1,10 @@
-using CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Commands.PopBalloonCommand;
-using CoreDomain.Scripts.Extensions;
-using CoreDomain.Scripts.Services.CommandFactory;
-using CoreDomain.Scripts.Services.Logger.Base;
+using Core.Extensions;
+using Core.Services.CommandFactory;
+using Core.Services.Logger.Base;
+using GameStates.GameState.Commands.PopBalloonCommand;
 using UnityEngine;
 
-namespace CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Mvc.Balloon
+namespace GameStates.GameState.Mvc.Balloon
 {
     public class BalloonsController : IBalloonsController
     {

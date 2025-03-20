@@ -1,17 +1,16 @@
 using System.Threading;
-using CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Mvc.Arrow;
-using CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Mvc.Balloon;
-using CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Mvc.Bubble;
-using CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Mvc.GamePlayUi;
-using CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Mvc.Level;
-using CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Services;
-using CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Services.GamePlayData;
-using CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Services.LevelCancellationToken;
-using CoreDomain.Scripts.Services.CommandFactory;
-using CoreDomain.Scripts.Services.StateMachineService;
+using Core.Services.CommandFactory;
+using Core.Services.StateMachineService;
+using GameStates.GameState.Services.GamePlayData;
+using GameStates.GameState.Services.LevelCancellationToken;
+using GameStates.GameState.Mvc.Arrow;
+using GameStates.GameState.Mvc.Balloon;
+using GameStates.GameState.Mvc.Bubble;
+using GameStates.GameState.Mvc.GamePlayUi;
+using GameStates.GameState.Mvc.Level;
 using UnityEngine;
 
-namespace CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Commands.StartLevel
+namespace GameStates.GameState.Commands.StartLevel
 {
     public class LoadLevelCommand : BaseCommand, ICommandAsync
     {

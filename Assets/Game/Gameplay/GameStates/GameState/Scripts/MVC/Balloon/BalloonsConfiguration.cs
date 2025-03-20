@@ -1,8 +1,8 @@
 using UnityEngine;
 
-namespace CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Mvc.Balloon
+namespace GameStates.GameState.Mvc.Balloon
 {
-    [CreateAssetMenu(fileName = "BalloonsConfiguration", menuName = "PracticAPI/Game/BalloonsConfiguration")]
+    [CreateAssetMenu(fileName = "BalloonsConfiguration", menuName = "Game/BalloonsConfiguration")]
     public class BalloonsConfiguration : ScriptableObject
     {
         public int PopScore = 5;

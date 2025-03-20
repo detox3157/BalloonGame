@@ -1,10 +1,10 @@
 using System;
 using System.Threading;
-using CoreDomain.Scripts.Extensions;
+using Core.Extensions;
 using DG.Tweening;
 using UnityEngine;
 
-namespace CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Mvc.Balloon
+namespace GameStates.GameState.Mvc.Balloon
 {
     public class BalloonView : PopableView
     {

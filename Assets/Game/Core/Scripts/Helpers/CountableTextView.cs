@@ -1,11 +1,11 @@
 ﻿using System;
 using System.Text;
 using System.Threading;
-using CoreDomain.Scripts.Services.Logger.Base;
+using Core.Services.Logger.Base;
 using TMPro;
 using UnityEngine;
 
-namespace CoreDomain.Scripts.Helpers
+namespace Core.Helpers
 {
     public class CountableTextView : MonoBehaviour
     {

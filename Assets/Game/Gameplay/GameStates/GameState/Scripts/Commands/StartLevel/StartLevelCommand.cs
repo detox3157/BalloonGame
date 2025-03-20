@@ -1,19 +1,18 @@
 using System.Threading;
-using CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Mvc.Arrow;
-using CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Mvc.GameInputActions;
-using CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Mvc.GamePlayUi;
-using CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Mvc.Score;
-using CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Services;
-using CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Services.GamePlayData;
-using CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Services.LevelCancellationToken;
-using CoreDomain.GameDomain.Scripts.Services.Levels;
-using CoreDomain.Scripts.Mvc.WorldCamera;
-using CoreDomain.Scripts.Services.CommandFactory;
-using CoreDomain.Scripts.Services.StateMachineService;
-using CoreDomain.Scripts.Utils;
+using Core.MVC.WorldCamera;
+using Core.Services.CommandFactory;
+using Core.Services.StateMachineService;
+using Core.Utils;
+using Gameplay.Services.Levels;
+using GameStates.GameState.Services.GamePlayData;
+using GameStates.GameState.Services.LevelCancellationToken;
+using GameStates.GameState.Mvc.Arrow;
+using GameStates.GameState.Mvc.GameInputActions;
+using GameStates.GameState.Mvc.GamePlayUi;
+using GameStates.GameState.Mvc.Score;
 using UnityEngine;
 
-namespace CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Commands.StartLevel
+namespace GameStates.GameState.Commands.StartLevel
 {
     public class StartLevelCommand :  BaseCommand, ICommandAsync
     {

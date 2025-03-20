@@ -2,7 +2,7 @@ using System;
 using System.Threading;
 using UnityEngine;
 
-namespace CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Mvc.GamePlayUi
+namespace GameStates.GameState.Mvc.GamePlayUi
 {
     public class GamePlayUiView : MonoBehaviour
     {

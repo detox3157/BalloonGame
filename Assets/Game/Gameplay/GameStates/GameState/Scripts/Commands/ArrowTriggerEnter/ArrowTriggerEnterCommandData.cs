@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Commands.ArrowTriggerEnter
+namespace GameStates.GameState.Commands.ArrowTriggerEnter
 {
     public class ArrowTriggerEnterCommandData
     {

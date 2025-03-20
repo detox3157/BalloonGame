@@ -1,14 +1,14 @@
 using System;
-using CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Services.LevelCancellationToken;
-using CoreDomain.Scripts.Extensions;
-using CoreDomain.Scripts.Services.Logger.Base;
-using CoreDomain.Scripts.Utils;
+using Core.Extensions;
+using Core.Services.Logger.Base;
+using Core.Utils;
+using GameStates.GameState.Services.LevelCancellationToken;
 using DG.Tweening;
 using DG.Tweening.Core;
 using DG.Tweening.Plugins.Options;
 using UnityEngine;
 
-namespace CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Mvc.Arrow
+namespace GameStates.GameState.Mvc.Arrow
 {
     public class ArrowMovementController
     {

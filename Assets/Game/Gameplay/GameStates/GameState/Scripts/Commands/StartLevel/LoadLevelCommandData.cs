@@ -1,4 +1,4 @@
-namespace CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Commands.StartLevel
+namespace GameStates.GameState.Commands.StartLevel
 {
     public class LoadLevelCommandData
     {

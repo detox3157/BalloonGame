@@ -1,14 +1,13 @@
 using System.Threading;
-using CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Mvc.Arrow;
-using CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Mvc.GameInputActions;
-using CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Mvc.Level;
-using CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Mvc.Score;
-using CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Services.LevelCancellationToken;
-using CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Services.PostProcessing;
-using CoreDomain.Scripts.Mvc.WorldCamera;
-using CoreDomain.Scripts.Services.CommandFactory;
+using Core.MVC.WorldCamera;
+using Core.Services.CommandFactory;
+using GameStates.GameState.Services.LevelCancellationToken;
+using GameStates.GameState.Mvc.Arrow;
+using GameStates.GameState.Mvc.GameInputActions;
+using GameStates.GameState.Mvc.Level;
+using GameStates.GameState.Mvc.Score;
 
-namespace CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Commands
+namespace GameStates.GameState.Commands
 {
     public class DisposeLevelCommand : BaseCommand, ICommandVoid
     {

@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Mvc.Arrow
+namespace GameStates.GameState.Mvc.Arrow
 {
     public class ArrowFactory
     {

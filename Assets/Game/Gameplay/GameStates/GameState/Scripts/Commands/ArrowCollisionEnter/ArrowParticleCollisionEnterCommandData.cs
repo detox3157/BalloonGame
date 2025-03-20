@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Commands.ArrowCollisionEnter
+namespace GameStates.GameState.Commands.ArrowCollisionEnter
 {
     public class ArrowParticleCollisionEnterCommandData
     {

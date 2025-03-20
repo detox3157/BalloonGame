@@ -1,4 +1,4 @@
-namespace CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Mvc.Balloon
+namespace GameStates.GameState.Mvc.Balloon
 {
     public interface IBalloonsController
     {

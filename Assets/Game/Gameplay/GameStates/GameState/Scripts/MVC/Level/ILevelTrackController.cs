@@ -1,8 +1,8 @@
 using System.Threading;
-using CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Mvc.Track;
+using GameStates.GameState.Mvc.Track;
 using UnityEngine;
 
-namespace CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Mvc.Level
+namespace GameStates.GameState.Mvc.Level
 {
     public interface ILevelTrackController
     {

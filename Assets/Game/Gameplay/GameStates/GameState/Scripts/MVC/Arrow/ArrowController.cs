@@ -1,17 +1,16 @@
-using CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Commands.ArrowCollisionEnter;
-using CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Commands.ArrowTriggerEnter;
-using CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Mvc.ArrowJumpBurstFX;
-using CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Services.LevelCancellationToken;
-using CoreDomain.Scripts.Services.AudioService;
-using CoreDomain.Scripts.Services.CommandFactory;
-using CoreDomain.Scripts.Services.Logger.Base;
-using CoreDomain.Scripts.Services.ResourcesLoaderService;
-using CoreDomain.Scripts.Services.UpdateService;
-using CoreDomain.Scripts.Utils;
+using Core.Services.AudioService;
+using Core.Services.CommandFactory;
+using Core.Services.Logger.Base;
+using Core.Utils;
+using Core.Services.ResourcesLoaderService;
+using Core.Services.UpdateService;
+using GameStates.GameState.Services.LevelCancellationToken;
+using GameStates.GameState.Commands.ArrowCollisionEnter;
+using GameStates.GameState.Commands.ArrowTriggerEnter;
 using UnityEngine;
 using Zenject;
 
-namespace CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Mvc.Arrow
+namespace GameStates.GameState.Mvc.Arrow
 {
     public class ArrowController : IArrowController, IFixedUpdatable
     {

@@ -1,11 +1,11 @@
-using CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Services.LevelCancellationToken;
-using CoreDomain.GameDomain.Scripts.States.LobbyState;
-using CoreDomain.Scripts.Mvc.UICamera;
-using CoreDomain.Scripts.Services.AudioService;
-using CoreDomain.Scripts.Services.Logger.Base;
-using CoreDomain.Scripts.Services.StateMachineService;
+using Core.MVC.UICamera;
+using Core.Services.AudioService;
+using Core.Services.Logger.Base;
+using Core.Services.StateMachineService;
+using Gameplay.LobbyState;
+using GameStates.GameState.Services.LevelCancellationToken;
 
-namespace CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Mvc.GamePlayUi
+namespace GameStates.GameState.Mvc.GamePlayUi
 {
     public class GamePlayUiController : IGamePlayUiController
     {

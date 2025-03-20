@@ -1,17 +1,14 @@
 using System;
 using System.Threading;
-using CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Mvc.Arrow;
-using CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Mvc.Balloon;
-using CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Mvc.Bullseye;
-using CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Mvc.Lava;
-using CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Services.LevelCancellationToken;
-using CoreDomain.Scripts.Services.AudioService;
-using CoreDomain.Scripts.Services.CommandFactory;
-using CoreDomain.Scripts.Services.Logger.Base;
-using CoreDomain.Scripts.Services.StateMachineService;
+using Core.Services.AudioService;
+using Core.Services.CommandFactory;
+using Core.Services.Logger.Base;
+using GameStates.GameState.Mvc.Arrow;
+using GameStates.GameState.Mvc.Balloon;
+using GameStates.GameState.Services.LevelCancellationToken;
 using UnityEngine;
 
-namespace CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Commands.ArrowCollisionEnter
+namespace GameStates.GameState.Commands.ArrowCollisionEnter
 {
     public class ArrowCollisionEnterCommand : BaseCommand, ICommandVoid
     {

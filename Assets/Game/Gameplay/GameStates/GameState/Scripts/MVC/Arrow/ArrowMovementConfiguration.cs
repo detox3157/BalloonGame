@@ -1,8 +1,8 @@
 using UnityEngine;
 
-namespace CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Mvc.Arrow
+namespace GameStates.GameState.Mvc.Arrow
 {
-    [CreateAssetMenu(fileName = "ArrowMovementConfiguration", menuName = "PracticAPI/GamePlay/ArrowMovementConfiguration")]
+    [CreateAssetMenu(fileName = "ArrowMovementConfiguration", menuName = "Game/ArrowMovementConfiguration")]
     public class ArrowMovementConfiguration : ScriptableObject
     {
         public float JumpRotationLoopSpeed = -13.5f;

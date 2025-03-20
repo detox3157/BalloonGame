@@ -1,11 +1,11 @@
 using System.Threading;
-using CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Mvc.Track;
-using CoreDomain.GameDomain.Scripts.Services.Levels;
-using CoreDomain.Scripts.Services.AddressablesLoader;
-using CoreDomain.Scripts.Services.Logger.Base;
+using Core.Services.AddressablesLoader;
+using Core.Services.Logger.Base;
+using Gameplay.Services.Levels;
+using GameStates.GameState.Mvc.Track;
 using UnityEngine;
 
-namespace CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Mvc.Level
+namespace GameStates.GameState.Mvc.Level
 {
     public class LevelTrackController : ILevelTrackController
     {

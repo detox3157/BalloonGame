@@ -1,8 +1,8 @@
-using CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Mvc.Balloon;
-using CoreDomain.Scripts.Services.CommandFactory;
+using Core.Services.CommandFactory;
+using GameStates.GameState.Mvc.Balloon;
 using UnityEngine;
 
-namespace CoreDomain.GameDomain.GameStateDomain.GamePlayDomain.Scripts.Commands.ArrowTriggerEnter
+namespace GameStates.GameState.Commands.ArrowTriggerEnter
 {
     public class ArrowTriggerEnterCommand : BaseCommand, ICommandVoid
     {
