@@ -5,6 +5,7 @@ using Core.Services.CommandFactory;
 using Core.Services.Logger.Base;
 using GameStates.GameState.Mvc.Arrow;
 using GameStates.GameState.Mvc.Balloon;
+using GameStates.GameState.Mvc.Bullseye;
 using GameStates.GameState.Services.LevelCancellationToken;
 using UnityEngine;
 

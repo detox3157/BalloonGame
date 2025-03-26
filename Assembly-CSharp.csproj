@@ -138,6 +138,7 @@
     <Compile Include="Assets\Game\Core\Scripts\Helpers\Pools\ResourcesPool.cs" />
     <Compile Include="Assets\Game\Core\Scripts\Utils\InputUtils.cs" />
     <Compile Include="Assets\Game\Core\Scripts\Utils\MathUtils.cs" />
+    <Compile Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\Audio\GamePlayAudioClipsScriptableObject.cs" />
     <Compile Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\Commands\ArrowCollisionEnter\ArrowCollisionEnterCommand.cs" />
     <Compile Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\Commands\ArrowCollisionEnter\ArrowCollisionEnterCommandData.cs" />
     <Compile Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\Commands\ArrowCollisionEnter\ArrowParticleCollisionEnterCommand.cs" />
@@ -157,11 +158,15 @@
     <Compile Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\Commands\ScoreChanged\ScoreChangedCommand.cs" />
     <Compile Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\Commands\ScoreChanged\ScoreChangedCommandData.cs" />
     <Compile Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\Commands\ShootInputInvokedCommand.cs" />
+    <Compile Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\Commands\StabbedBullseyeCommand.cs" />
     <Compile Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\Commands\StartLevel\LoadLevelCommand.cs" />
     <Compile Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\Commands\StartLevel\LoadLevelCommandData.cs" />
     <Compile Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\Commands\StartLevel\StartLevelCommand.cs" />
     <Compile Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\Initiator\GamePlayInitiator.cs" />
     <Compile Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\Initiator\IGamePlayInitiator.cs" />
+    <Compile Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\MVC\ArrowJumpBurstFX\ArrowJumpBurstFXController.cs" />
+    <Compile Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\MVC\ArrowJumpBurstFX\ArrowJumpBurstFXPool.cs" />
+    <Compile Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\MVC\ArrowJumpBurstFX\ArrowJumpBurstFXView.cs" />
     <Compile Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\MVC\Arrow\ArrowController.cs" />
     <Compile Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\MVC\Arrow\ArrowFactory.cs" />
     <Compile Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\MVC\Arrow\ArrowMovementConfiguration.cs" />
@@ -178,6 +183,7 @@
     <Compile Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\MVC\Bubble\BubblesController.cs" />
     <Compile Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\MVC\Bubble\BubblesView.cs" />
     <Compile Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\MVC\Bubble\IBubblesController.cs" />
+    <Compile Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\MVC\Bullseye\BullseyeView.cs" />
     <Compile Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\MVC\GameInputActions\GameInputActionsController.cs" />
     <Compile Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\MVC\GameInputActions\IGameInputActionsController.cs" />
     <Compile Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\MVC\GamePlayUi\BeforeGameUiView.cs" />
@@ -190,6 +196,8 @@
     <Compile Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\MVC\Level\ILevelTrackController.cs" />
     <Compile Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\MVC\Level\LevelFactory.cs" />
     <Compile Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\MVC\Level\LevelTrackController.cs" />
+    <Compile Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\MVC\PostProcessing\IPostProcessingService.cs" />
+    <Compile Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\MVC\PostProcessing\PostProcessingService.cs" />
     <Compile Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\MVC\ScoreFX\IScoreFXController.cs" />
     <Compile Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\MVC\ScoreFX\ScoreFXController.cs" />
     <Compile Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\MVC\ScoreFX\ScoreGainedFXPool.cs" />
@@ -1180,6 +1188,7 @@
     <Content Include="Assets\Game\Core\Scripts\Helpers\Pools\PoolData.cs.meta" />
     <Content Include="Assets\Game\Core\Scripts\Helpers\Pools\PrefabsPool.cs.meta" />
     <Content Include="Assets\Game\Core\Scripts\Helpers\Pools\ResourcesPool.cs.meta" />
+    <Content Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\Audio\GamePlayAudioClipsScriptableObject.cs.meta" />
     <Content Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\Commands\ArrowCollisionEnter\ArrowCollisionEnterCommand.cs.meta" />
     <Content Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\Commands\ArrowCollisionEnter\ArrowCollisionEnterCommandData.cs.meta" />
     <Content Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\Commands\ArrowCollisionEnter\ArrowParticleCollisionEnterCommand.cs.meta" />
@@ -1200,6 +1209,9 @@
     <Content Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\Commands\StartLevel\StartLevelCommand.cs.meta" />
     <Content Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\Initiator\GamePlayInitiator.cs.meta" />
     <Content Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\Initiator\IGamePlayInitiator.cs.meta" />
+    <Content Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\MVC\ArrowJumpBurstFX\ArrowJumpBurstFXController.cs.meta" />
+    <Content Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\MVC\ArrowJumpBurstFX\ArrowJumpBurstFXPool.cs.meta" />
+    <Content Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\MVC\ArrowJumpBurstFX\ArrowJumpBurstFXView.cs.meta" />
     <Content Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\MVC\Arrow\ArrowController.cs.meta" />
     <Content Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\MVC\Arrow\ArrowFactory.cs.meta" />
     <Content Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\MVC\Arrow\ArrowMovementConfiguration.cs.meta" />
@@ -1216,6 +1228,7 @@
     <Content Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\MVC\Bubble\BubblesController.cs.meta" />
     <Content Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\MVC\Bubble\BubblesView.cs.meta" />
     <Content Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\MVC\Bubble\IBubblesController.cs.meta" />
+    <Content Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\MVC\Bullseye\BullseyeView.cs.meta" />
     <Content Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\MVC\GameInputActions\GameInputActionsController.cs.meta" />
     <Content Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\MVC\GameInputActions\IGameInputActionsController.cs.meta" />
     <Content Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\MVC\GamePlayUi\BeforeGameUiView.cs.meta" />
@@ -1228,6 +1241,8 @@
     <Content Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\MVC\Level\ILevelTrackController.cs.meta" />
     <Content Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\MVC\Level\LevelFactory.cs.meta" />
     <Content Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\MVC\Level\LevelTrackController.cs.meta" />
+    <Content Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\MVC\PostProcessing\IPostProcessingService.cs.meta" />
+    <Content Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\MVC\PostProcessing\PostProcessingService.cs.meta" />
     <Content Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\MVC\ScoreFX\IScoreFXController.cs.meta" />
     <Content Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\MVC\ScoreFX\ScoreFXController.cs.meta" />
     <Content Include="Assets\Game\Gameplay\GameStates\GameState\Scripts\MVC\ScoreFX\ScoreGainedFXPool.cs.meta" />

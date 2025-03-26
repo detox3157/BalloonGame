@@ -7,6 +7,7 @@ using GameStates.GameState.Mvc.GamePlayUi;
 using GameStates.GameState.Mvc.Score;
 using GameStates.GameState.Services.GamePlayData;
 using Gameplay.Services.Levels;
+using GameStates.GameState.Services.PostProcessing;
 using UnityEngine;
 
 namespace GameStates.GameState.Commands

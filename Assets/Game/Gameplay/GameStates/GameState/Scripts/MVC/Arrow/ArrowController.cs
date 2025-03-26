@@ -7,6 +7,7 @@ using Core.Services.UpdateService;
 using GameStates.GameState.Services.LevelCancellationToken;
 using GameStates.GameState.Commands.ArrowCollisionEnter;
 using GameStates.GameState.Commands.ArrowTriggerEnter;
+using GameStates.GameState.Mvc.ArrowJumpBurstFX;
 using UnityEngine;
 using Zenject;
 
